@@ -5,6 +5,15 @@
     <description>Ed25519-verified Windows beta updates</description>
     <link>https://github.com/zhaomc911/Tasio-Releases/releases</link>
     <item>
+      <title>Tasio 1.1.1-beta.2</title>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.1.1-beta.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 25 Dec 2026 14:31:19 GMT</pubDate>
+      <description>删除标签后，已完成任务仍保留原标签的名称和颜色。建议在所有桌面设备上更新后再删除标签。旧版已清除的标签无法自动找回。</description>
+      <enclosure url="https://github.com/zhaomc911/Tasio-Releases/releases/download/v1.1.1-beta.2/Tasio-1.1.1-beta.2-windows-x64-setup.exe" length="14821973" type="application/octet-stream" sparkle:edSignature="xe7H0HF3g7U1p3vF+7PkBUxRpnKm82Yclyr9gekJtAuMfAdFEeKO5gouCFv9EuAiPGHwLnUB8/dFSqW2iFohBg==" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART /TASIOUPDATE" />
+    </item>
+    <item>
       <title>Tasio 1.1.1-beta.1</title>
       <sparkle:version>11</sparkle:version>
       <sparkle:shortVersionString>1.1.1-beta.1</sparkle:shortVersionString>
