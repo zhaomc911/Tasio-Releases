@@ -2,6 +2,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Tasio 1.1.1-beta.1</title>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.1.1-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 25 Dec 2026 07:09:09 GMT</pubDate>
+      <description>### 标签管理
+
+- 长按标签，或点击标签栏的编辑按钮，即可拖动调整顺序。任务编辑器也会使用这个顺序，设置按账号保存在本机。
+- 删除标签前会提示确认。已关联的任务、备注和完成记录都会保留。
+- 支持更多标签颜色。开启系统的“减少动态效果”后，编辑标签时不再抖动。
+
+### 任务与备注
+
+- 任务备注支持添加图片。
+- 完成每日或每周任务后，任务会在下一个周期开始时重新出现在未完成列表中。
+- 修复了窗口较窄、字号较大时截止日期显示不全的问题。
+</description>
+      <enclosure url="https://github.com/zhaomc911/Tasio-Releases/releases/download/v1.1.1-beta.1/Tasio-1.1.1-beta.1-macos-universal.zip" length="25109108" type="application/octet-stream" sparkle:edSignature="C8VYEzsPeTkrpkVnBlUVbLea9RA6y70ZAq0d49t7fuonX4N26PAP8qzXa7MnzI9uBbmr02P9wS3xlWz9ZJaVBQ==" sparkle:os="macos" />
+    </item>
+    <item>
       <title>Tasio 1.1.0-beta.1</title>
       <sparkle:version>8</sparkle:version>
       <sparkle:shortVersionString>1.1.0-beta.1</sparkle:shortVersionString>

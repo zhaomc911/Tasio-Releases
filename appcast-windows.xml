@@ -5,6 +5,15 @@
     <description>Ed25519-verified Windows beta updates</description>
     <link>https://github.com/zhaomc911/Tasio-Releases/releases</link>
     <item>
+      <title>Tasio 1.1.1-beta.1</title>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.1.1-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 25 Dec 2026 07:20:00 GMT</pubDate>
+      <description>Tasio 1.1.1-beta.1 — Windows x64 公开测试版。请先保存编辑中的任务。更新后应用将重启。</description>
+      <enclosure url="https://github.com/zhaomc911/Tasio-Releases/releases/download/v1.1.1-beta.1/Tasio-1.1.1-beta.1-windows-x64-setup.exe" length="14822696" type="application/octet-stream" sparkle:edSignature="LWxuuqr7IXDnm0PpeH+4rAuBmqBeeAz34yLIM2YoVIqytM8WFerN1SRwQCiiv4s5ow1m71lNlCPqV0BkuX1PCw==" sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART /TASIOUPDATE" />
+    </item>
+    <item>
       <title>Tasio 1.0.0-beta.3</title>
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.0.0-beta.3</sparkle:shortVersionString>
